@@ -1,2 +1,1 @@
-# AI-SmartClustering_Ecommerce
-Unsupervised learning example project - ecommerce
+This is a Unsupervised Learning project.
